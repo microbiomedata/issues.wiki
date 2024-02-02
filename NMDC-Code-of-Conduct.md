@@ -1,0 +1,1 @@
+Find the NMDC Code of Conduct at https://github.com/microbiomedata/nmdc-schema/blob/main/CODE_OF_CONDUCT.md
